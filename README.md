@@ -1,3 +1,5 @@
+
+
 # YOLOV5 + Deepsort Tracking with ROS Noetic and Pytorch
 ---
 
@@ -63,10 +65,10 @@ you can follow the official website to install the correct version of [pytorch](
 
 ```bash
     # for dectection only
-    roslaunch yolov5_deepsort detector.launch
+    roslaunch deepsort_yolov5 detector.launch
 
     # for tracking
-    roslaunch yolov5_deepsort tracker.launch
+    roslaunch deepsort_yolov5 tracker.launch
 ```
 
 4. open ``rviz`` if you didn't open it, and add the `detected_objects_image/IMAGE` or `tracked_objects_image/IMAGE` based on your task to the display panel. You can now see the result in the rviz.
@@ -79,4 +81,4 @@ you can follow the official website to install the correct version of [pytorch](
 - [yolov5](https://github.com/ultralytics/yolov5)
 - [deep_sort](https://github.com/nwojke/deep_sort)
 
-Note: please follow the [LICENCE](https://github.com/ultralytics/yolov5/blob/master/LICENSE) of YOLOv5! 
+Note: please follow the [LICENCE](https://github.com/ultralytics/yolov5/blob/master/LICENSE) of YOLOv5!
